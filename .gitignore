@@ -1,0 +1,7 @@
+target/
+*.class
+.DS_Store
+*.log
+.postman/
+postman/collections/
+postman/globals/
